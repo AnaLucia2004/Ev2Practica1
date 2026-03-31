@@ -1,0 +1,36 @@
+body {
+    font-family: Arial;
+    background-color: navajowhite;
+    margin: 20px;
+    text-align: center;
+}
+
+h2 {
+    margin-top: 40px;
+}
+
+/* TEXTO */
+.descripcion {
+    width: 70%;
+    margin: 0 auto 20px auto;
+    line-height: 1.6;
+}
+
+/* CONTENEDOR DE IMÁGENES */
+.imagenes {
+    display: flex;
+    flex-direction: row; /* 🔥 fila horizontal */
+    justify-content: space-between; /* 🔥 espacio entre */
+    align-items: center;
+
+    width: 70%;
+    margin: 0 auto 40px auto;
+}
+
+/* IMÁGENES */
+.imagenes img {
+    width: 30%;
+    height: 150px;
+    object-fit: cover;
+    border: 2px solid #aaa;
+}
